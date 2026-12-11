@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix Remix Remix Remix Remix Remix Gehad EL-Masry | حيتان الكيمياء والعلوم",
+  "description": "منصة Gehad EL-Masry التعليمية للكيمياء والعلوم المتكاملة للمرحلتين الإعدادية والثانوية",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
